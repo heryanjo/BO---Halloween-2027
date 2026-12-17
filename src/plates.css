@@ -1,0 +1,8 @@
+.plate{width:100vw;height:100vh;position:relative;overflow:hidden;container-type:inline-size;text-align:center;background:#09090b}
+.lineup{display:flex;height:100%;align-items:center}.lineup img{width:16.66667%;height:100%;object-fit:cover}
+.back{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}
+.identity{padding:6cqw 12cqw}.identity .logo{width:82%}.identity .type{font:4cqw Cinzel;margin-top:4cqw}.identity p{font-size:2cqw;margin:1cqw auto 5cqw}.swatches{display:flex;justify-content:center}.swatches span{width:20%;font-size:1.5cqw;padding:1cqw 0;outline:1px solid #444}
+.pLogo{position:absolute;top:41%;width:100%;font:1.65cqw Cinzel;letter-spacing:.45cqw}.pLogo img{width:56%;margin:0 auto 1.4cqw}
+.pText,.promo{position:absolute;bottom:0;width:100%;background:#070708eb;padding:4cqw 0;font:3.7cqw Georgia;box-shadow:0 -4cqw 8cqw #070708}
+.pText img{margin:auto;width:45%}.plate small{display:block;font:600 1.9cqw Manrope;letter-spacing:.6cqw;margin:3cqw 0 0;color:#eacba3}.plate h2{font:500 6.6cqw Cinzel;margin:1cqw 0;color:#f6eee2}.promo img{width:13cqw;margin:auto}.promo b{font:14cqw Cinzel}.promo{padding:6cqw 0}.promo h2{font-size:7cqw}
+

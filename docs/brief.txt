@@ -1,0 +1,760 @@
+# BLACK OWL HALLOWEEN 2027
+## THE HOLLOWVERSE — MASTER CREATIVE PROPOSAL
+
+Act as a world-class Creative Director, Art Director, Brand Designer, Concept Artist, Immersive Experience Designer, Character Designer, Environmental Designer, and Senior Creative Frontend Developer.
+
+Your task is to create a complete, presentation-ready Halloween creative proposal for Black Owl, a premium nightlife and entertainment brand operating across six outlets in Indonesia.
+
+This is not a generic Halloween moodboard. Build an original, expandable Halloween intellectual property with the quality of a premium cinematic franchise, international immersive exhibition, or AAA dark fantasy game.
+
+## 1. PROJECT OBJECTIVE
+
+Create a recurring Halloween master brand that Black Owl can use every year, regardless of changes in individual outlet themes.
+
+Develop six interconnected Halloween worlds, each featuring a unique environment, decoration system, original guardian character, visual identity, and immersive guest experience.
+
+The final deliverables must include:
+
+- Complete original creative concept.
+- Master Halloween branding and logo.
+- Six realm identities.
+- Six original guardian characters.
+- Complete decoration visualizations.
+- Detailed decoration atlas.
+- Interactive localhost presentation website.
+- Fullscreen presentation mode.
+- Presentation-ready PDF export.
+- Organized original image asset library.
+- Image generation prompt library.
+
+Prioritize quality, visual consistency, creative originality, and clarity over the quantity of content.
+
+## 2. MASTER BRAND
+
+Brand name: THE HOLLOWVERSE
+
+Presented by: BLACK OWL
+
+Annual edition: Chapter I — The Awakening
+
+Year: 2027
+
+Tagline: Six Worlds. One Nightmare.
+
+Brand category: Annual Immersive Halloween Experience.
+
+Character collective: The Hollow Guardians.
+
+Individual worlds: The Realms.
+
+Narrative:
+
+Every Halloween, the boundary between the human world and an unknown universe becomes unstable. Six ancient portals emerge, revealing six extraordinary worlds. Each world is ruled by a mysterious guardian.
+
+Black Owl becomes the gateway to these worlds.
+
+The Hollowverse must be designed as a permanent Halloween franchise, capable of introducing new worlds, characters, and stories in future years.
+
+Future chapter examples:
+
+- Chapter II — Beyond the Veil.
+- Chapter III — The Reckoning.
+- Chapter IV — The Final Eclipse.
+
+## 3. MASTER VISUAL IDENTITY
+
+Develop an original, premium cinematic logo.
+
+Create a distinctive symbol representing an eclipse and six fractured portals.
+
+The master logo must remain independent of any individual realm.
+
+Art direction:
+
+- Cinematic dark fantasy.
+- Custom cinematic serif typography.
+- Obsidian black.
+- Antique silver.
+- Monumental and mysterious.
+- Premium nightlife aesthetic.
+- Timeless rather than seasonal.
+- Avoid generic pumpkins, bats, blood splatters, and cheap Halloween graphics.
+
+Generate and deliver:
+
+1. Master logo.
+2. Standalone symbol.
+3. Horizontal logo.
+4. Stacked logo.
+5. Black and white logo.
+6. Transparent PNG versions.
+7. Editable SVG logo.
+8. Six realm-specific material and color variations.
+9. Animated logo reveal concept.
+10. Brand usage guidelines.
+11. Typography and color system.
+
+Use the official Black Owl logo only if the original brand asset is available in the project folder. Never invent or distort the official Black Owl logo.
+
+If the official asset is unavailable, use a clearly identified temporary text treatment and report the missing asset.
+
+## 4. THE SIX REALMS
+
+### REALM I — THE CURSED DYNASTY
+
+Theme: Cursed ancient Egyptian kingdom.
+
+Tagline: The dead shall rise again.
+
+Guardian: KHEPRA — The Eternal Pharaoh.
+
+Character direction: Monumental humanoid pharaoh, obsidian armor, antique gold ornaments, royal mask, amber glowing eyes, dark ceremonial cape, original Hollowverse emblem.
+
+Color palette: Black, antique gold, sandstone, amber.
+
+Decoration requirements:
+
+- Monumental Egyptian temple facade.
+- Ancient tomb entrance tunnel.
+- Illuminated hieroglyphs.
+- Oversized Egyptian pillars.
+- Giant scarab sculptures.
+- Ancient guardian statues.
+- Suspended ceremonial fabric.
+- Pharaoh throne centerpiece.
+- Ancient relic bar.
+- Royal burial chamber VIP area.
+- Sarcophagus photo installation.
+- Obelisks and LED candles.
+- Sandstone ruins and architectural reliefs.
+
+Signature experience: The Awakening Pharaoh.
+
+LED direction: Sandstorms, animated hieroglyphs, ancient portals, and guardian awakening.
+
+### REALM II — CARNIVAL OF MADNESS
+
+Theme: Haunted vintage theatrical circus.
+
+Tagline: The show never ends.
+
+Guardian: THE RINGMASTER — The Master of Madness.
+
+Character direction: Tall theatrical humanoid, elegant crimson coat, top hat, cracked porcelain mask, white gloves, mysterious ceremonial cane.
+
+Color palette: Crimson, black, aged ivory, antique brass.
+
+Decoration requirements:
+
+- Giant vintage circus marquee.
+- Monumental theatrical mask entrance.
+- Vintage ticket booth.
+- Red and ivory circus drapery.
+- Oversized playing cards.
+- Floating theatrical props.
+- Decorative circus cages.
+- Distorted mirrors.
+- Vintage carnival posters.
+- Haunted main stage.
+- Twisted concession bar.
+- Ringmaster private chamber.
+- Giant jack-in-the-box photo installation.
+
+Signature experience: The Midnight Show.
+
+LED direction: Twisted carousel, animated masks, surreal carnival illusions, and theatrical guardian sequences.
+
+### REALM III — THE LOST DOMINION
+
+Theme: Prehistoric volcanic dinosaur world.
+
+Tagline: Humanity was never at the top.
+
+Guardian: VARKON — The Apex Sovereign.
+
+Character direction: Original reptilian humanoid guardian, fossil armor, obsidian scales, glowing volcanic fissures, prehistoric predator silhouette.
+
+Color palette: Volcanic black, amber, burnt orange, dark red.
+
+Decoration requirements:
+
+- Giant dinosaur skull entrance.
+- Fossil excavation tunnel.
+- Oversized dinosaur sculptures.
+- Giant T-Rex head.
+- Suspended pterosaurs.
+- Hanging fossil skeletons.
+- Prehistoric vegetation.
+- Volcanic rock formations.
+- Glowing lava effects.
+- Dinosaur eggs.
+- Volcanic crater DJ booth.
+- Amber fossil laboratory bar.
+- Predator territory VIP area.
+
+Signature experience: The Apex Awakening.
+
+LED direction: Volcanic eruptions, prehistoric landscapes, giant predators, and glowing lava.
+
+### REALM IV — THE FROZEN KINGDOM
+
+Theme: Ancient frozen civilization and Ice Age creatures.
+
+Tagline: Some things should remain frozen.
+
+Guardian: CRYON — The Frozen King.
+
+Character direction: Monumental ice guardian, translucent crystal armor, frozen stone anatomy, icicle crown, internally illuminated blue fissures.
+
+Color palette: Ice blue, cold white, silver, cyan.
+
+Decoration requirements:
+
+- Frozen castle entrance.
+- Immersive ice cave tunnel.
+- Giant mammoth sculpture.
+- Saber-tooth creature sculpture.
+- Oversized icicles.
+- Suspended ice crystals.
+- Glacier wall formations.
+- Frozen fossil installations.
+- Crystal ice bar.
+- Frozen throne DJ booth.
+- Frozen royal VIP chamber.
+- Mammoth trapped inside translucent ice photo installation.
+- Frosted crystal table ornaments.
+
+Signature experience: The Ice Break.
+
+LED direction: Blizzards, aurora, cracking ice, frozen landscapes, and awakening guardian.
+
+### REALM V — THE GIANT WILDS
+
+Theme: Oversized insect forest where humans feel miniature.
+
+Tagline: You are no longer the predator.
+
+Guardian: NYXARA — The Queen of the Swarm.
+
+Character direction: Original insectoid humanoid queen, iridescent beetle armor, antenna-inspired crown, monumental moth wings, glowing violet eyes.
+
+Color palette: Emerald green, deep forest black, ultraviolet, violet.
+
+Decoration requirements:
+
+- Giant tree roots entrance.
+- Oversized grass tunnel.
+- Monumental mushrooms.
+- Giant spiders.
+- Giant beetles.
+- Giant praying mantises.
+- Oversized caterpillars.
+- Suspended dragonflies.
+- Giant spider webs.
+- Oversized foliage.
+- Giant insect eggs.
+- Bioluminescent mushroom bar.
+- Insect queen nest DJ booth.
+- Hidden cocoon VIP chamber.
+- Giant praying mantis photo installation.
+
+The visual perspective must consistently make human visitors feel miniature.
+
+Signature experience: The Swarm.
+
+LED direction: Macro insect environments, glowing spores, moving insect swarms, and bioluminescent forest.
+
+### REALM VI — THE ABYSS
+
+Theme: Lost underwater civilization and deep-sea horror.
+
+Tagline: What sleeps beneath shall rise.
+
+Guardian: THALASSOR — The Abyssal King.
+
+Character direction: Original deep-sea humanoid king, obsidian and coral armor, bioluminescent eyes, ancient oceanic crown, mysterious tentacle silhouette.
+
+Color palette: Deep ocean blue, cyan, turquoise, abyssal black.
+
+Decoration requirements:
+
+- Sunken civilization entrance.
+- Shipwreck tunnel.
+- Ancient underwater ruins.
+- Monumental Kraken tentacles.
+- Suspended glowing jellyfish.
+- Oversized anglerfish.
+- Giant deep-sea creatures.
+- Coral formations.
+- Hanging seaweed.
+- Sunken treasure chamber bar.
+- Abyssal throne DJ booth.
+- Lost underwater palace VIP chamber.
+- Giant anglerfish photo installation.
+- Bioluminescent coral table ornaments.
+
+Avoid cheerful aquarium aesthetics. The environment must feel ancient, mysterious, cinematic, immersive, and premium.
+
+Signature experience: Rise of the Abyss.
+
+LED direction: Underwater caustics, deep ocean landscapes, giant sea creatures, mysterious ruins, and awakening guardian.
+
+## 5. CHARACTER DESIGN SYSTEM
+
+All six guardians must belong to the same cinematic franchise.
+
+Maintain consistent art direction, visual quality, character presentation, material realism, and shared Hollowverse symbolism.
+
+Each guardian must have a unique silhouette and recognizable visual identity.
+
+Generate for each character:
+
+- Cinematic character hero artwork.
+- Full-body front view.
+- Full-body side view.
+- Full-body back view.
+- Three-quarter view.
+- Portrait close-up.
+- Armor and material detail.
+- Character scale comparison with an adult human.
+- Physical statue concept.
+- Character sheet suitable for future 3D development.
+
+Use a consistent approved master character reference for every subsequent image of that character.
+
+Never independently regenerate character anatomy or costume without referencing the approved character design.
+
+Characters must be intimidating and mysterious, but avoid excessive gore.
+
+## 6. IMAGE GENERATION — MANDATORY
+
+Every major visual in the proposal must be supported by an original generated image.
+
+Do not use generic stock photography, unrelated internet images, CSS gradients, emoji, placeholder boxes, or simple SVG illustrations as substitutes for concept artwork.
+
+Inspect available image-generation capabilities before starting.
+
+If an image-generation skill or tool is available, use it directly.
+
+If image generation requires an external API, identify the supported provider and required configuration. Never expose API keys in source code.
+
+If no actual image-generation capability is available, stop the image-production stage, report the blocker, and prepare a complete generation manifest and prompt library. Do not falsely claim that images have been generated.
+
+Generate artwork in batches with consistent art direction.
+
+### Master assets
+
+- Master Hollowverse key visual.
+- Master logo presentation.
+- Six portals visual.
+- Six guardian lineup.
+- Universe environment artwork.
+- Master brand identity presentation.
+
+### Required image assets for EACH realm
+
+1. Cinematic realm hero environment.
+2. Exterior facade visualization.
+3. Entrance portal visualization.
+4. Reception area visualization.
+5. Main hall wide-angle visualization.
+6. Ceiling decoration visualization.
+7. DJ booth and stage visualization.
+8. Bar decoration visualization.
+9. VIP area visualization.
+10. Photo spot visualization.
+11. Table decoration visualization.
+12. Wall and environmental decoration visualization.
+13. Guardian hero artwork.
+14. Guardian turnaround character sheet.
+15. Guardian portrait and detail sheet.
+16. Physical guardian statue visualization.
+17. Decoration asset breakdown board.
+18. Lighting and atmosphere visualization.
+19. LED screen visual concept.
+20. Realm-specific key visual poster.
+
+Target approximately 120 realm assets plus master brand assets.
+
+Prioritize image quality. Generate the most important images first, review them, and then expand the remaining asset library.
+
+Do not create a separate low-quality image merely to satisfy an asset count.
+
+### Image quality requirements
+
+- Photorealistic cinematic rendering.
+- Premium immersive nightlife environment.
+- Realistic materials and textures.
+- Physically plausible lighting.
+- Strong composition.
+- High-resolution output.
+- Clear scale relationships.
+- No distorted architecture.
+- No malformed anatomy.
+- No duplicated limbs.
+- No random text.
+- No watermarks.
+- No inconsistent character designs.
+- No invented Black Owl logos.
+
+Environment images should primarily use landscape 16:9.
+
+Character artwork should primarily use portrait 2:3.
+
+Character sheets and decoration breakdowns should use landscape layouts.
+
+Generate artwork without embedded labels wherever possible. Add accurate typography and labels separately in the website.
+
+Store every generated asset locally with descriptive filenames.
+
+Maintain an asset manifest containing:
+
+- Asset ID.
+- Realm.
+- Asset category.
+- Generation prompt.
+- Reference image dependencies.
+- File path.
+- Generation status.
+- Approval status.
+- Source classification.
+
+Classify original generated concept artwork separately from external visual references.
+
+## 7. DECORATION ATLAS
+
+Create a comprehensive visual decoration catalog for each realm.
+
+For every decoration item, include:
+
+- Decoration name.
+- Original generated visualization.
+- Intended location.
+- Creative purpose.
+- Visual description.
+- Proposed material appearance.
+- Relative scale.
+- Lighting direction.
+- Static or animated appearance.
+- Guest interaction potential.
+- Priority classification: Hero, Supporting, or Accent.
+
+Use human scale references where useful.
+
+Do not invent final dimensions, structural specifications, quantities, fabrication budgets, or engineering approvals.
+
+Actual venue measurements are not yet available.
+
+Clearly distinguish conceptual decoration design from final technical production.
+
+## 8. GUEST EXPERIENCE
+
+Develop an immersive guest journey for every realm.
+
+Sequence:
+
+1. Exterior discovery.
+2. Portal arrival.
+3. Entrance transformation.
+4. First environment reveal.
+5. Guardian encounter.
+6. Main hall immersion.
+7. Photo opportunity.
+8. Signature midnight experience.
+9. Exit and lasting brand memory.
+
+Develop visual storytelling for each stage.
+
+Ensure proposed decorations do not conceptually obstruct emergency exits, circulation routes, operational areas, or guest sightlines.
+
+All installation concepts remain subject to venue surveys and safety approvals.
+
+## 9. CAMPAIGN APPLICATIONS
+
+Develop visual concepts for:
+
+- Master campaign key visual.
+- Six individual realm posters.
+- Instagram portrait flyers.
+- Instagram Story artwork.
+- Guardian introduction cards.
+- Halloween teaser campaign.
+- Countdown campaign.
+- LED environment visuals.
+- Motion flyer storyboard.
+- Guardian reveal animation storyboard.
+- Best costume voting visuals.
+- Event merchandise concepts.
+
+Keep the campaign unified under the Hollowverse master identity.
+
+## 10. INTERACTIVE PRESENTATION WEBSITE
+
+Build a premium local presentation website.
+
+Recommended stack:
+
+- React.
+- Vite.
+- TypeScript.
+- CSS or Tailwind CSS.
+- GSAP for selected cinematic transitions.
+- Lucide icons where necessary.
+
+Avoid unnecessary backend services.
+
+No database, authentication, paid hosting, or cloud storage is required.
+
+All content and artwork must be stored locally.
+
+The website must run with a simple command:
+
+npm install
+
+npm run dev
+
+Provide a README with clear Windows and macOS instructions.
+
+### Design direction
+
+Create a cinematic editorial experience inspired by premium film campaigns, AAA game websites, and luxury immersive exhibitions.
+
+Do not create a generic SaaS dashboard.
+
+Avoid:
+
+- Excessive rounded cards.
+- Generic purple gradients.
+- Excessive glassmorphism.
+- Repetitive bento grids.
+- Emoji icons.
+- Generic AI-generated marketing copy.
+- Unnecessary animations.
+- Oversized empty sections.
+- Placeholder imagery.
+
+Use:
+
+- Fullscreen cinematic artwork.
+- Strong typography.
+- Immersive compositions.
+- Carefully controlled negative space.
+- Realm-specific accent colors.
+- Subtle film grain.
+- Smooth transitions.
+- Restrained parallax.
+- Consistent editorial grids.
+- High-quality image galleries.
+
+### Website structure
+
+1. Opening cinematic hero.
+2. The Hollowverse universe introduction.
+3. Master brand identity.
+4. Six interactive realm selection portals.
+5. Individual realm pages.
+6. The Hollow Guardians character gallery.
+7. Decoration atlas.
+8. Guest experience journey.
+9. Campaign applications.
+10. Annual franchise roadmap.
+11. Creative summary.
+12. Sources and artwork classification.
+
+Each realm page must contain:
+
+- Hero image.
+- Realm title and tagline.
+- Narrative.
+- Color palette.
+- Guardian introduction.
+- Character sheet.
+- Environmental visualizations.
+- Complete decoration breakdown.
+- Lighting and atmosphere.
+- LED concept.
+- Signature experience.
+- Guest journey.
+
+Include an image lightbox and fullscreen gallery.
+
+Provide a simple way to compare the six realms.
+
+Outlet assignments must remain editable. Do not permanently assign themes to specific outlets without approval.
+
+## 11. PRESENTATION MODE
+
+Create a dedicated fullscreen presentation mode.
+
+Use a 16:9 presentation canvas.
+
+Features:
+
+- Keyboard navigation.
+- Previous and next slide.
+- Slide overview.
+- Fullscreen mode.
+- Slide progress indicator.
+- Presenter-friendly navigation.
+- Clear readable typography.
+- Minimal UI during presentation.
+
+The presentation must tell a coherent story, rather than simply showing the website pages.
+
+Suggested sequence:
+
+1. Opening cover.
+2. Creative objective.
+3. Master concept.
+4. Master logo.
+5. Six worlds overview.
+6. Individual realm introductions.
+7. Guardian character designs.
+8. Decoration visualizations.
+9. Signature guest experiences.
+10. Campaign applications.
+11. Long-term IP potential.
+12. Closing statement.
+
+Use additional slides as necessary for decoration details.
+
+## 12. PDF EXPORT
+
+Generate a presentation-ready landscape PDF.
+
+The PDF must be usable independently of the website.
+
+Ensure:
+
+- Correct page breaks.
+- No clipped text.
+- No cropped essential artwork.
+- No blank pages.
+- Consistent margins.
+- Embedded images.
+- Readable text.
+- Clear visual hierarchy.
+- Page numbering.
+- Source and artwork classification.
+
+Export filename:
+
+BLACK_OWL_HALLOWEEN_2027_THE_HOLLOWVERSE.pdf
+
+Use browser-based PDF export or an appropriate PDF skill.
+
+## 13. LANGUAGE
+
+Use English for:
+
+- Master branding.
+- Realm names.
+- Character names.
+- Taglines.
+- Campaign headlines.
+
+Use professional Indonesian for:
+
+- Concept explanations.
+- Decoration descriptions.
+- Creative rationale.
+- Presentation notes.
+
+Maintain concise, premium, presentation-ready copy.
+
+## 14. PROJECT ORGANIZATION
+
+Organize the project into clear folders:
+
+/src
+/public/assets/branding
+/public/assets/realms/egypt
+/public/assets/realms/circus
+/public/assets/realms/dinosaur
+/public/assets/realms/ice-age
+/public/assets/realms/giant-wilds
+/public/assets/realms/abyss
+/public/assets/characters
+/public/assets/campaign
+/docs
+/prompts
+/exports
+
+Maintain:
+
+- README.md
+- AGENTS.md
+- CREATIVE_DIRECTION.md
+- BRAND_GUIDELINES.md
+- CHARACTER_BIBLE.md
+- DECORATION_ATLAS.md
+- IMAGE_GENERATION_MANIFEST.json
+- IMAGE_PROMPTS.md
+- SOURCES.md
+- PROGRESS.md
+
+Use structured data for realm content so descriptions, images, and outlet assignments can be updated easily.
+
+## 15. SKILLS AND WORKFLOW
+
+Inspect installed skills and available tools.
+
+Use relevant skills for:
+
+- Image generation.
+- Frontend design.
+- Art direction.
+- Brand identity.
+- Character consistency.
+- PDF creation.
+- Browser testing.
+- Visual quality assurance.
+
+Do not install unnecessary dependencies or unknown third-party skills without reviewing their purpose and permissions.
+
+Work in phases:
+
+Phase 1: Creative direction and brand identity.
+
+Phase 2: Master logo and six guardian design approvals.
+
+Phase 3: Hero environment artwork for all six realms.
+
+Phase 4: Detailed decoration visualization and asset generation.
+
+Phase 5: Website development.
+
+Phase 6: Presentation mode and PDF export.
+
+Phase 7: Final visual and functional quality assurance.
+
+Maintain progress in PROGRESS.md so work can resume without repeating completed tasks.
+
+Avoid regenerating approved assets unnecessarily.
+
+## 16. FINAL QUALITY CONTROL
+
+Before declaring completion:
+
+- Review every page and presentation slide.
+- Check every image for visual errors.
+- Verify character consistency.
+- Verify all realm names and taglines.
+- Verify decoration completeness.
+- Verify image paths.
+- Check website responsiveness.
+- Test presentation keyboard controls.
+- Test fullscreen mode.
+- Test PDF export.
+- Check browser console errors.
+- Confirm all referenced assets exist locally.
+- Clearly identify incomplete or blocked deliverables.
+- Distinguish generated original concepts from external references.
+
+Do not claim completion while required artwork is missing.
+
+This proposal is for creative concept approval. Do not conduct vendor research, fabricate budget estimates, or present unverified engineering specifications.
+
+The final result should feel like Black Owl is launching its own original Halloween cinematic universe, not simply decorating six nightclubs for Halloween.
+
+Begin by inspecting the project folder and available skills. Establish the creative direction, asset manifest, and project structure before generating the first approved visual batch.

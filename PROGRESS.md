@@ -1,0 +1,14 @@
+# The Hollowverse
+## Versi tinjauan kreatif • 17 Desember 2026
+
+1. Arah kreatif dan identitas tersimpan di docs. Dua belas versi vektor dan PNG transparan tersedia di public/assets/branding.
+2. Enam potret utama menjadi acuan internal untuk turnaround, detail dan studi patung. Belum ada persetujuan klien. Jaga potret sebagai acuan sampai ada arahan revisi.
+3. Enam visual utama ruang dan enam studi LED tersimpan lokal.
+4. Total 64 gambar sumber termasuk papan lingkungan dan properti. Terdapat 72 panel ruang dan 81 panel objek turunan. Sebanyak 24 komposisi melengkapi kampanye dan identitas. Semua 253 entri manifest memiliki berkas dan acuan yang tersedia. Jangan hitung WebP sebagai gambar baru.
+5. Situs, pemilih dunia, mode galeri, atlas, perjalanan, poster, alur kampanye dan peta bab tahunan sudah terhubung. Alokasi outlet masih kosong.
+6. Presentasi dan PDF 58 halaman sudah diekspor. JPEG untuk PDF berasal dari PNG lokal agar berkas portabel. Semua halaman telah dirender dan ditinjau dalam lembar pratinjau.
+7. Build berhasil. Uji Chrome lokal pada lebar 320, 390, 768 dan 1440 piksel tidak menemukan luapan horizontal, kesalahan konsol atau gambar rusak. Layar penuh, ikhtisar, tombol arah dan galeri diperiksa.
+
+## Keputusan yang masih terbuka
+
+Mintakan aset resmi Black Owl dan persetujuan arah logo serta Guardian sebelum produksi. Sesuaikan ornamen yang berbeda antarsudut terhadap berkas induk untuk 3D. Tetapkan outlet setelah survei. Konfirmasi akses, jalur evakuasi, penempatan objek, keamanan dan garis pandang bersama tim venue. Tidak ada ukuran, biaya, atau keputusan teknis final.

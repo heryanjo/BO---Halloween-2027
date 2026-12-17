@@ -1,0 +1,50 @@
+[
+  {
+    "id": "egypt-breakdown",
+    "prompt": "Use this environment reference to match materials, lighting and colors in THE CURSED DYNASTY. Ultra detailed 16:9 film production artwork. No text, logos or labels. A prop department breakdown sheet. On flat very dark grey background, evenly spaced exactly 4 columns x 4 rows grid with no lines. Each cell contains one complete isolated realistic miniature scenic set piece, straight-on isometric, no cropping, no shadows touching other cells. In reading order:  Monumental Egyptian temple facade. Ancient tomb entrance tunnel. Illuminated hieroglyphs. Oversized Egyptian pillars. Giant scarab sculptures. Ancient guardian statues. Suspended ceremonial fabric. Pharaoh throne centerpiece. Ancient relic bar. Royal burial chamber VIP area. Sarcophagus photo installation. Obelisks and LED candles. Sandstone ruins and architectural reliefs. Fill spare slots with texture samples."
+  },
+  {
+    "id": "egypt-led",
+    "prompt": "Use this environment reference to match materials, lighting and colors in THE CURSED DYNASTY. Ultra detailed 16:9 film production artwork. No text, logos or labels. Create FULL BLEED immersive cinematic LED screen content, not a photograph of a venue, just the actual landscape projected. No stage, no people, no humanoids. Depict the instant before a guardian awakens. Sandstorms, animated hieroglyphs, ancient portals, and guardian awakening."
+  },
+  {
+    "id": "circus-breakdown",
+    "prompt": "Use this environment reference to match materials, lighting and colors in CARNIVAL OF MADNESS. Ultra detailed 16:9 film production artwork. No text, logos or labels. A prop department breakdown sheet. On flat very dark grey background, evenly spaced exactly 4 columns x 4 rows grid with no lines. Each cell contains one complete isolated realistic miniature scenic set piece, straight-on isometric, no cropping, no shadows touching other cells. In reading order:  Giant vintage circus marquee. Monumental theatrical mask entrance. Vintage ticket booth. Red and ivory circus drapery. Oversized playing cards. Floating theatrical props. Decorative circus cages. Distorted mirrors. Vintage carnival posters. Haunted main stage. Twisted concession bar. Ringmaster private chamber. Giant jack-in-the-box photo installation. Fill spare slots with texture samples."
+  },
+  {
+    "id": "circus-led",
+    "prompt": "Use this environment reference to match materials, lighting and colors in CARNIVAL OF MADNESS. Ultra detailed 16:9 film production artwork. No text, logos or labels. Create FULL BLEED immersive cinematic LED screen content, not a photograph of a venue, just the actual landscape projected. No stage, no people, no humanoids. Depict the instant before a guardian awakens. Twisted carousel, animated masks, surreal carnival illusions, and theatrical guardian sequences."
+  },
+  {
+    "id": "dinosaur-breakdown",
+    "prompt": "Use this environment reference to match materials, lighting and colors in THE LOST DOMINION. Ultra detailed 16:9 film production artwork. No text, logos or labels. A prop department breakdown sheet. On flat very dark grey background, evenly spaced exactly 4 columns x 4 rows grid with no lines. Each cell contains one complete isolated realistic miniature scenic set piece, straight-on isometric, no cropping, no shadows touching other cells. In reading order:  Giant dinosaur skull entrance. Fossil excavation tunnel. Oversized dinosaur sculptures. Giant T-Rex head. Suspended pterosaurs. Hanging fossil skeletons. Prehistoric vegetation. Volcanic rock formations. Glowing lava effects. Dinosaur eggs. Volcanic crater DJ booth. Amber fossil laboratory bar. Predator territory VIP area. Fill spare slots with texture samples."
+  },
+  {
+    "id": "dinosaur-led",
+    "prompt": "Use this environment reference to match materials, lighting and colors in THE LOST DOMINION. Ultra detailed 16:9 film production artwork. No text, logos or labels. Create FULL BLEED immersive cinematic LED screen content, not a photograph of a venue, just the actual landscape projected. No stage, no people, no humanoids. Depict the instant before a guardian awakens. Volcanic eruptions, prehistoric landscapes, giant predators, and glowing lava."
+  },
+  {
+    "id": "ice-age-breakdown",
+    "prompt": "Use this environment reference to match materials, lighting and colors in THE FROZEN KINGDOM. Ultra detailed 16:9 film production artwork. No text, logos or labels. A prop department breakdown sheet. On flat very dark grey background, evenly spaced exactly 4 columns x 4 rows grid with no lines. Each cell contains one complete isolated realistic miniature scenic set piece, straight-on isometric, no cropping, no shadows touching other cells. In reading order:  Frozen castle entrance. Immersive ice cave tunnel. Giant mammoth sculpture. Saber-tooth creature sculpture. Oversized icicles. Suspended ice crystals. Glacier wall formations. Frozen fossil installations. Crystal ice bar. Frozen throne DJ booth. Frozen royal VIP chamber. Mammoth trapped inside translucent ice photo installation. Frosted crystal table ornaments. Fill spare slots with texture samples."
+  },
+  {
+    "id": "ice-age-led",
+    "prompt": "Use this environment reference to match materials, lighting and colors in THE FROZEN KINGDOM. Ultra detailed 16:9 film production artwork. No text, logos or labels. Create FULL BLEED immersive cinematic LED screen content, not a photograph of a venue, just the actual landscape projected. No stage, no people, no humanoids. Depict the instant before a guardian awakens. Blizzards, aurora, cracking ice, frozen landscapes, and awakening guardian."
+  },
+  {
+    "id": "giant-wilds-breakdown",
+    "prompt": "Use this environment reference to match materials, lighting and colors in THE GIANT WILDS. Ultra detailed 16:9 film production artwork. No text, logos or labels. A prop department breakdown sheet. On flat very dark grey background, evenly spaced exactly 4 columns x 4 rows grid with no lines. Each cell contains one complete isolated realistic miniature scenic set piece, straight-on isometric, no cropping, no shadows touching other cells. In reading order:  Giant tree roots entrance. Oversized grass tunnel. Monumental mushrooms. Giant spiders. Giant beetles. Giant praying mantises. Oversized caterpillars. Suspended dragonflies. Giant spider webs. Oversized foliage. Giant insect eggs. Bioluminescent mushroom bar. Insect queen nest DJ booth. Hidden cocoon VIP chamber. Giant praying mantis photo installation. Fill spare slots with texture samples."
+  },
+  {
+    "id": "giant-wilds-led",
+    "prompt": "Use this environment reference to match materials, lighting and colors in THE GIANT WILDS. Ultra detailed 16:9 film production artwork. No text, logos or labels. Create FULL BLEED immersive cinematic LED screen content, not a photograph of a venue, just the actual landscape projected. No stage, no people, no humanoids. Depict the instant before a guardian awakens. Macro insect environments, glowing spores, moving insect swarms, and bioluminescent forest."
+  },
+  {
+    "id": "abyss-breakdown",
+    "prompt": "Use this environment reference to match materials, lighting and colors in THE ABYSS. Ultra detailed 16:9 film production artwork. No text, logos or labels. A prop department breakdown sheet. On flat very dark grey background, evenly spaced exactly 4 columns x 4 rows grid with no lines. Each cell contains one complete isolated realistic miniature scenic set piece, straight-on isometric, no cropping, no shadows touching other cells. In reading order:  Sunken civilization entrance. Shipwreck tunnel. Ancient underwater ruins. Monumental Kraken tentacles. Suspended glowing jellyfish. Oversized anglerfish. Giant deep-sea creatures. Coral formations. Hanging seaweed. Sunken treasure chamber bar. Abyssal throne DJ booth. Lost underwater palace VIP chamber. Giant anglerfish photo installation. Bioluminescent coral table ornaments. Fill spare slots with texture samples."
+  },
+  {
+    "id": "abyss-led",
+    "prompt": "Use this environment reference to match materials, lighting and colors in THE ABYSS. Ultra detailed 16:9 film production artwork. No text, logos or labels. Create FULL BLEED immersive cinematic LED screen content, not a photograph of a venue, just the actual landscape projected. No stage, no people, no humanoids. Depict the instant before a guardian awakens. Underwater caustics, deep ocean landscapes, giant sea creatures, mysterious ruins, and awakening guardian."
+  }
+]
