@@ -1,6 +1,10 @@
 # BLACK OWL HALLOWEEN 2027
 ## The Hollowverse • Chapter I — The Awakening
 
+**Website live** — https://heryanjo.github.io/BO---Halloween-2027/
+
+GitHub Pages dibangun otomatis dari branch main melalui GitHub Actions. Repository ini berstatus public sesuai persetujuan pemilik. Semua kode, konsep gambar, prompt dan PDF dapat diakses publik.
+
 **Untuk membuka langsung tanpa server**, klik dua kali [Buka Hollowverse.html](<Buka Hollowverse.html>) di File Explorer atau Finder. Biarkan file ini di samping folder public karena gambar dimuat dari folder tersebut. Setelah mengubah kode situs, jalankan `node scripts/offline.mjs` untuk memperbarui salinan ini.
 
 [Buka PDF presentasi](exports/BLACK_OWL_HALLOWEEN_2027_THE_HOLLOWVERSE.pdf) untuk pemutaran mandiri. Seluruh materi adalah konsep untuk tinjauan kreatif. BLACK OWL ditulis sementara dengan huruf biasa. Logo resmi belum tersedia.

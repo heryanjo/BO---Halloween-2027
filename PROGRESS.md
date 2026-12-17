@@ -1,6 +1,8 @@
 # The Hollowverse
 ## Versi tinjauan kreatif • 17 Desember 2026
 
+Publikasi GitHub disiapkan untuk repository heryanjo/BO---Halloween-2027. Pemilik menyetujui perubahan dari private menjadi public untuk GitHub Pages. Workflow membangun situs dari main dan memakai awalan jalur /BO---Halloween-2027/.
+
 1. Arah kreatif dan identitas tersimpan di docs. Dua belas versi vektor dan PNG transparan tersedia di public/assets/branding.
 2. Enam potret utama menjadi acuan internal untuk turnaround, detail dan studi patung. Belum ada persetujuan klien. Jaga potret sebagai acuan sampai ada arahan revisi.
 3. Enam visual utama ruang dan enam studi LED tersimpan lokal.
