@@ -1,6 +1,8 @@
 import {marks,series,crest,goods,plan,acts,traits,minis,ranges,references} from './october.js'
 import {realms,art,brand} from './data.js'
 import {gsap} from 'gsap'
+import {catalog,packaging} from './merch.js'
+import './merch.css'
 const map=(a,f)=>a.map(f).join('')
 const mini=i=>series+'mini-'+i+'.webp'
 const more=(id,t)=>'<a class="more" href="#'+id+'">'+t+' <span>↗</span></a>'
@@ -20,8 +22,10 @@ const pages={
  return '<div class="toyStage"><div class="toy">'+image(mini(i),minis[i])+'</div><div><small>Series 01 &nbsp; / &nbsp; 0'+(i+1)+' of 06</small><h2>'+minis[i]+'</h2><p>'+traits[i]+'</p><div class="shelf">'+map(minis,(m,j)=>'<button data-module="minis" data-n="'+j+'" aria-label="'+m+'" aria-pressed="'+(i===j)+'"><img src="'+mini(j)+'" alt=""></button>')+'</div>'+more('merch','Merchandise')+'</div></div>'
  },
  goods(i){
- const [name,stage,items,note]=goods[i]
- return tabs(goods.map(x=>x[0]),'goods',i)+'<div class="phase"><div><small>'+stage+'</small><h3>'+name+'</h3><p>'+note+'</p></div><ul>'+map(items.split('|'),t=>'<li>'+t+'</li>')+'</ul></div>'
+ const groups=i===catalog.length?catalog:[catalog[i]]
+ return tabs([...goods.map(x=>x[0]),'Semua produk'],'goods',i)+map(groups,({name,stage,products,note})=>
+ '<div class="merchPanel"><div class="rangeIntro"><div><small>'+stage+'</small><h3>'+name+'</h3></div><p>'+note+'</p></div>'+
+ '<div class="productShelf">'+map(products,({title,url})=>'<figure>'+image(url,title)+'<figcaption>'+title+'</figcaption></figure>')+'</div></div>')
  }
 }
 function program(k){
@@ -35,9 +39,18 @@ const related=(exclude='')=>'<div class="also">'+map(Object.entries({home:'The H
 export const signature=()=>block('mark',pages.mark(0))
 export const phasesPanel=()=>'<p class="lede">Dari unggahan pertama hingga kunjungan, setiap materi mengajak tamu melakukan satu hal. Pilih periode untuk melihat pesan, tindakan dan hasil yang diukur.</p>'+block('plan',pages.plan(0))
 export const highlights=()=>'<section class="seasons"><small>October 2027</small><h2>Daylight to midnight</h2><div>'+map([['kids','Hollowverse Kids',series+'minis.webp','Siang bersama keluarga'],['nights','After Dark',art(realms[1],'hall'),'Malam untuk dewasa'],['collectibles','Mini Guardians',mini(4),'Seri koleksi pertama'],['merch','Merchandise',series+'capsule.webp','Katalog produk']],([id,t,u,l])=>'<a href="#'+id+'"><img loading="lazy" src="'+u+'" alt=""><span><small>'+l+'</small>'+t+' ↗</span></a>')+'</div></section>'
+const boxFeature=()=>`<section class="boxFeature">
+ <div class="boxStage">${image(packaging,'Mini Guardians • Blind Box')}</div>
+ <div class="boxStory"><small>Mini Guardians · Series 01</small>
+ <h2>Blind Box</h2><p>Nyxara menjaga rahasia di setiap kotak. Buka kantong emas untuk menemukan satu dari enam figur vinil beserta kartu ceritanya.</p>
+ <div class="boxActions"><button data-unbox>Coba buka kotak</button><button data-pack hidden>Lihat kemasan</button></div>
+ <span class="boxStatus" aria-live="polite">Simulasi koleksi · 6 karakter</span>
+ </div></section>`
 export const extras={
- collectibles:()=>'<section class="collection"><small>Hollowverse collectibles</small><h1>Mini Guardians</h1>'+block('minis',pages.minis(0))+'<p>Usulan figur vinil koleksi dengan kartu cerita dan kotak berwarna sesuai dunia. Pilih karakter favorit satu per satu atau susun enam kotak membentuk satu gerhana.</p></section>',
- merch:()=>intro('Chapter I · Product studies','Merchandise','Mulai dari paspor yang dipakai pada hari acara. Lanjutkan dengan pakaian prapesan dan figur setelah sampelnya disetujui.',series+'capsule.webp','The Founders Collection')+'<section><small>36 ide produk · 6 kategori</small><h2>Collection guide</h2>'+block('goods',pages.goods(0))+'</section><section class="split">'+image('/assets/campaign/merch.webp','Eclipse essentials')+'<div><h3>The first drop</h3><p>Paspor, stiker dan kartu menjadi paket masuk. Kaus dan tote menjadi pilihan tambahan. Token dari logam membawa ukiran bab tahunan. Semua produk masih berupa usulan.</p>'+more('collectibles','Mini Guardians')+'</div></section>',
+ collectibles:()=>'<section class="collection"><small>Hollowverse collectibles</small><h1>Mini Guardians</h1>'+block('minis',pages.minis(0))+'<p>Pilih figur untuk membaca ceritanya, atau coba temukan satu penjaga dalam kemasan kejutan.</p></section>'+boxFeature(),
+ merch:()=>'<section class="storeTitle"><small>Chapter I · The Awakening</small><h1>Merchandise</h1><button class="catalogJump" data-catalog>Lihat 36 produk ↓</button></section>'+boxFeature()+
+ '<section class="merchCatalog"><small>36 mockup · 6 kategori</small><h2>Collection guide</h2>'+block('goods',pages.goods(catalog.length))+'</section>'+
+ '<section class="split">'+image(series+'capsule.webp','The Founders Collection')+'<div><h3>The first drop</h3><p>Paspor, stiker dan kartu menjadi paket masuk. Kaus dan tote menjadi pilihan tambahan. Token dari logam membawa ukiran bab tahunan. Semua produk masih berupa usulan.</p>'+more('collectibles','Mini Guardians')+'</div></section>',
  nights:()=>intro('Oktober · Sesi dewasa','After Dark','Di balik setiap pintu ada satu ketukan yang hilang. Bentuk tim di meja, ikuti petunjuk sang penjaga dan tentukan siapa yang menguasai panggung tengah malam.',brand('six-portals'),'The six gates')+program('nights'),
  kids:()=>intro('Oktober · Sesi siang keluarga','Hollowverse Kids','Enam sahabat kecil kehilangan cahaya gerhana. Bantu mereka menemukan kembali enam tanda lewat permainan, kerajinan dan parade keluarga.',series+'minis.webp','Meet the Mini Guardians')+
  '<section class="passport"><small>Paspor interaktif</small><h2>Find the six</h2><p>Sentuh setiap teman untuk mengumpulkan cap dan membaca ceritanya.</p><div class="stampRow">'+map(minis,(m,i)=>'<button data-stamp="'+i+'" aria-pressed="false"><img src="'+mini(i)+'" alt="">'+m+'</button>')+'</div><p aria-live="polite" id="count">0 / 6 cap terkumpul</p><button data-reset>Mulai lagi ↻</button></section>'+program('kids')
@@ -45,13 +58,42 @@ export const extras={
 export function extraPage(k){return '<div class="special '+k+'">'+extras[k]()+related(k)+'</div>'}
 export function interact(el,reduce){
  const {module:k,n,stamp,reset}=el.dataset
+ if(el.hasAttribute('data-catalog')){
+  document.querySelector('.merchCatalog').scrollIntoView({behavior:reduce?'instant':'smooth'})
+  return true
+ }
+ if(el.matches('[data-unbox],[data-pack]')){
+  const box=el.closest('.boxFeature')
+  const stage=box.querySelector('.boxStage'),open=box.querySelector('[data-unbox]'),back=box.querySelector('[data-pack]')
+  const reveal=el===open
+  const i=Math.floor(Math.random()*minis.length)
+  const replace=()=>{
+   stage.innerHTML=reveal?image(mini(i),minis[i]):image(packaging,'Mini Guardians • Blind Box')
+   stage.classList.toggle('revealed',reveal)
+   open.textContent=reveal?'Buka lagi':'Coba buka kotak'
+   back.hidden=!reveal
+   box.querySelector('.boxStatus').textContent=reveal?minis[i]+' · Ketuk figur untuk membalik kartunya.':'Simulasi koleksi · 6 karakter'
+  }
+  const finish=()=>{
+   open.disabled=back.disabled=false
+   if(box.isConnected && (document.activeElement===document.body || box.contains(document.activeElement)))open.focus({preventScroll:true})
+  }
+  if(reduce){replace();finish()}
+  else{
+   open.disabled=back.disabled=true
+   gsap.timeline({onComplete:finish}).to(stage,{rotationY:85,scale:.86,opacity:0,duration:.32,ease:'power2.in'}).call(replace)
+    .fromTo(stage,{rotationY:-85},{rotationY:0,opacity:1,scale:1,duration:.6,ease:'back.out(1.3)',clearProps:'transform,opacity',immediateRender:false})
+  }
+  return true
+ }
  if(k){
  const target=el.closest('.module')
  const left=target.querySelector('.switch')?.scrollLeft
  target.innerHTML=pages[k](Number(n))
  if(left)target.querySelector('.switch').scrollLeft=left
  target.querySelector('[aria-pressed=true]').focus({preventScroll:true})
- if(!reduce)gsap.from(target.querySelector('.phase,.markArt img,.toy'),{opacity:0,rotationY:k==='minis'?-42:0,y:12,duration:.5,ease:'power3.out'})
+ if(!reduce&&k==='goods')gsap.from(target.querySelectorAll('.switch + .merchPanel figure'),{opacity:0,y:14,duration:.38,stagger:.04})
+ else if(!reduce)gsap.from(target.querySelector('.phase,.markArt img,.toy'),{opacity:0,rotationY:k==='minis'?-42:0,y:12,duration:.5,ease:'power3.out'})
  return true
  }
  if(stamp!==undefined||reset!==undefined){

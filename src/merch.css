@@ -1,0 +1,52 @@
+.storeTitle{display:grid;grid-template-columns:1fr auto;align-items:center;padding-block:2.6vw}
+.storeTitle small{grid-column:1/-1}
+.storeTitle h1{margin:10px 0 0;font-size:clamp(32px,4.2vw,82px)}
+.catalogJump{letter-spacing:.06em;font-size:14px;border-bottom:1px solid var(--gold);padding:12px 0}
+.boxFeature{display:grid;grid-template-columns:1.55fr 1fr;align-items:center;gap:5vw;perspective:1500px;background:#f4eef6;color:#302036;--accent:#704467;--sub:#543b52;padding-block:4vw}
+.boxStage{display:grid;place-items:center;aspect-ratio:16/10;min-width:0}
+.boxStage .artwork{background:none}
+.boxStage img{max-height:42vw;object-fit:contain}
+.boxStage.revealed .artwork{max-width:min(68%,40vw);transform:rotate(-3deg);background:#fff2de;box-shadow:0 16px 40px #34132226;border:8px solid #fff9ee;border-radius:16px;overflow:hidden}
+.boxStage.revealed img{max-height:31vw;mix-blend-mode:multiply}
+.boxStory h2{margin:12px 0 20px;font-family:Georgia,serif;font-size:clamp(44px,5vw,100px);letter-spacing:-.04em}
+.boxStory p{font-size:clamp(15px,1.1vw,22px);line-height:1.65}
+.boxActions{display:flex;align-items:center;flex-wrap:wrap;gap:18px;margin:25px 0 12px}
+.boxActions button{min-height:46px;font-size:14px;font-weight:600}
+.boxActions [data-unbox]{background:#382238;color:#fff6ec;padding:0 24px;transition:.22s}
+.boxActions [data-unbox]:hover{background:#633753}
+.boxActions [data-pack]{border-bottom:1px solid}
+.boxStatus{display:block;font-size:13px;line-height:1.6}
+.merchCatalog{padding-top:4vw;scroll-margin-top:78px}
+.merchPanel+.merchPanel{margin-top:5vw;padding-top:1vw;border-top:1px solid var(--rule)}
+.rangeIntro{display:grid;grid-template-columns:1fr 1.3fr;gap:28px;align-items:center;margin:2.6vw 0}
+.rangeIntro h3{margin-top:6px}
+.rangeIntro p{font-size:clamp(14px,1.1vw,20px)}
+.productShelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3vw 1.5vw}
+.productShelf .artwork{overflow:hidden;position:relative}
+.productShelf .artwork:after{content:'+';font:300 28px Manrope;position:absolute;right:14px;bottom:10px;color:#30241e}
+.productShelf img{aspect-ratio:1;object-fit:cover;transition:transform .6s}
+.productShelf .artwork:hover img{transform:scale(1.05)}
+.productShelf figcaption{font:500 clamp(15px,1.33vw,24px) var(--serif)}
+@media(max-width:950px){
+.boxFeature{gap:3vw;grid-template-columns:1fr 1fr}.boxStory h2{font-size:40px}
+.boxActions{gap:10px}.boxActions button{font-size:13px}.boxActions [data-unbox]{padding:0 14px}
+}
+@media(max-width:700px){
+.storeTitle,.boxFeature,.rangeIntro{display:block}.storeTitle{padding-block:22px}
+.storeTitle h1{margin-bottom:4px}.catalogJump{font-size:13px}
+.boxFeature{padding-block:30px}.boxStory{margin-top:28px}
+.boxStage img{max-height:68vw}.boxStage.revealed .artwork{max-width:58%}.boxStage.revealed img{max-height:55vw}
+.merchCatalog{padding-top:48px}.rangeIntro{margin:28px 0 20px}.rangeIntro p{margin-top:8px}
+.productShelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 12px}
+.productShelf .artwork:after{font-size:21px;right:6px;bottom:2px}
+.productShelf figcaption{font-size:13px}
+}
+.slide .merchSheet{display:grid;grid-template-columns:25cqw 1fr;gap:3cqw;align-items:center;height:100%}
+.merchSheet h2{font-size:2.8cqw;margin:1cqw 0 2cqw}
+.merchSheet p{font-size:1.25cqw}
+.merchGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1cqw 1.25cqw}
+.merchGrid img{height:18.5cqw;object-fit:contain;width:100%}
+.merchGrid figcaption{font-size:1.1cqw;line-height:1.25;margin:.5cqw 0 0}
+.slide.packShot{background:#f4eef6;color:#302036;--rule:#30203644}
+.packShot .folio,.packShot p{color:#513652;text-shadow:none}
+.packShot .spread h2{font-family:Georgia,serif;font-size:4.6cqw}

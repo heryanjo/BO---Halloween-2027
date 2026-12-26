@@ -9,6 +9,8 @@ GitHub Pages dibangun otomatis dari branch main melalui GitHub Actions. Reposito
 
 [Buka PDF presentasi](exports/BLACK_OWL_HALLOWEEN_2027_THE_HOLLOWVERSE.pdf) untuk pemutaran mandiri. Seluruh materi adalah konsep untuk tinjauan kreatif. BLACK OWL ditulis sementara dengan huruf biasa. Logo resmi belum tersedia.
 
+[Katalog merchandise](exports/HOLLOWVERSE_MERCHANDISE.pdf) memuat 36 mockup produk dan kemasan Mini Guardians. [Coba buka blind box di situs](https://heryanjo.github.io/BO---Halloween-2027/#merch). Untuk membuat ulang potongan gambar dari enam papan produk lokal, jalankan `node scripts/merch.mjs` lalu `node scripts/assets.mjs`.
+
 ### Windows dan macOS
 Gunakan Node.js 24 dan npm. Di Windows buka PowerShell pada folder HALLOWEEN. Di macOS buka Terminal dan gunakan cd menuju folder proyek. Jalankan dua perintah berikut dari folder yang berisi package.json.
 

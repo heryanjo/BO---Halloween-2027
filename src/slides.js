@@ -1,5 +1,6 @@
 import {realms,brand,art,objective,premise,identity,source,safety,editions,future,campaign,motion,phases,scenes} from './data.js'
-import {series,crest,marks,acts,plan,ranges,goods,references} from './october.js'
+import {catalog,packaging} from './merch.js'
+import {series,crest,marks,acts,plan,ranges,references} from './october.js'
 import {logo} from './plates.js'
 export const slides=[]
 const img=(url,alt='')=>'<img src="'+url+'" alt="'+alt+'">'
@@ -48,9 +49,12 @@ for(const k of ['nights','kids']){
  add(day?'Hollowverse Kids':'After Dark','<div class="programPair">'+acts[k].slice(offset,offset+2).map(([t,g,p,end],i)=>'<div><small>'+ranges[i+offset]+' · '+g+'</small>'+text(t,p)+'<p>'+end+'</p></div>').join('')+'</div><div class="programStrip">'+[offset,offset+1].map(i=>img(day?series+'mini-'+i+'.webp':art(realms[i],['reception','photo','stage','lighting'][i]))).join('')+'</div>',day?'sunrise':'')
  }
 }
-split('Collectibles • Series 01','Mini Guardians','Siluet mahkota, sayap dan warna setiap penjaga ikut berubah menjadi figur mungil. Mulai dengan satu prototipe vinil dan kartu cerita. Tawarkan figur pilihan atau enam kotak yang membentuk gerhana ketika disusun.',series+'minis.webp')
+split('Collectibles • Series 01','Mini Guardians','Siluet mahkota, sayap dan warna setiap penjaga ikut berubah menjadi figur mungil. Mulai dengan satu prototipe vinil dan kartu cerita. Setiap figur membawa kartu cerita dan segel emas yang sama.',series+'minis.webp')
+add('Mini Guardians • Series 01','<div class="spread">'+text('Blind Box','Nyxara menghiasi setiap kotak ivory beraksen lavender dan foil emas. Di dalamnya, kantong buram menyembunyikan satu dari enam figur vinil. Kartu cerita memperkenalkan penjaga yang ditemukan.')+img(packaging)+'</div>','packShot')
 split('Merchandise • Collection','The first drop','Cetak paspor dan stiker untuk permainan Oktober. Buka prapesan pakaian setelah sampel diterima. Pisahkan koleksi dewasa dari hadiah sesi anak. Setiap produk masih berupa usulan.',series+'capsule.webp')
-for(const half of [0,3])add('Merchandise • Product guide','<div class="productGuide">'+goods.slice(half,half+3).map(([t,g,items,note])=>'<div><small>'+g+'</small><h3>'+t+'</h3><p>'+items.split('|').join(' · ')+'</p><p>'+note+'</p></div>').join('')+'</div>')
+for(const {name,stage,note,products} of catalog){
+ add('Merchandise • '+name,'<div class="merchSheet"><div><small>'+stage+'</small>'+text(name,note)+'</div><div class="merchGrid">'+products.map(p=>'<figure>'+img(p.url,p.title)+'<figcaption>'+p.title+'</figcaption></figure>').join('')+'</div></div>')
+}
 split('Merchandise','Objects after midnight','Gelang menandai dunia pilihan. Pin dan kaus membawa bentuk gerhana ke keseharian. Bagian belakang token menyimpan ukiran bab yang berubah setiap tahun. Contoh material masih berupa studi visual.', '/assets/campaign/merch.webp')
 add('Annual franchise','<h2>The next opening</h2>'+editions.map((s,i)=>'<div class="road"><small>Chapter '+realms[i].n+'</small><h3>'+s+'</h3><p>'+future[i]+'</p></div>').join(''))
 split('Creative review','The first chapter','Konsep The Hollowverse telah disepakati. Enam dunia saat ini menjadi contoh untuk menguji program Oktober. Setelah survei, pasangkan dunia dengan outlet berdasarkan urutan masuk, garis pandang ke DJ, dan ruang untuk antrean foto. Penugasan outlet masih terbuka.',brand('six-portals'))

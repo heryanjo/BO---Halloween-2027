@@ -1,5 +1,9 @@
 # The Hollowverse
 
+## Katalog merchandise
+
+Presentasi kini memuat 84 slide. Bagian koleksi tersedia sebagai PDF 10 halaman. Halaman #merch menampilkan 36 mockup dalam enam kategori. Pengunjung bisa mencoba membuka blind box di #merch dan #collectibles. Semua rancangan produk dan kemasan masih berupa konsep untuk ditinjau.
+
 ## Revisi program Oktober
 
 Konsep Hollowverse disetujui pemilik. KV, logo, enam dunia dan referensi Guardian asli dipertahankan. Dunia masih bisa diganti. Desain Mini Guardians dan produk turunan merupakan usulan baru.

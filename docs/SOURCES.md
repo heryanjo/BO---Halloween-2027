@@ -1,5 +1,7 @@
 # Asal materi
 
+Katalog merchandise menambahkan tujuh gambar sumber dari alat gambar OpenAI. Enam papan produk dipisahkan menjadi 36 mockup, ditambah satu gambar kemasan blind box. [Arahan visual](../prompts/merch.json) menggunakan simbol Hollowverse dan figur Mini Guardians yang sudah ada. Manifest kini berisi 304 entri, termasuk 73 gambar sumber. Simbol, teks pada kemasan dan warna cetak perlu diperiksa lagi sebelum produksi.
+
 Revisi Oktober menambahkan dua gambar sumber dari alat gambar bawaan OpenAI. Enam figur orisinal dibuat dengan acuan susunan potret Guardian, lalu dipisahkan menjadi kartu. Gambar kapsul produk memperlihatkan pilihan material. Total 66 gambar sumber dan 261 entri manifest.
 
 Rujukan program yang diadaptasi untuk Hollowverse meliputi [misteri malam Natural History Museum](https://www.nhm.ac.uk/events/quantum-gate.html), [panggung kostum NightLifeCon](https://www.calacademy.org/nightlife/nightlifecon), [perburuan stiker Disneyland](https://disneyland.disney.go.com/events-tours/plutos-pumpkin-pursuit/) dan [kreasi keluarga LEGOLAND](https://www.legoland.com/california/our-company/blog/brick-or-treat-guide/). [MotionSites Turntable](https://motionsites.ai/design/turntable) menjadi referensi interaksi yang merespons tindakan pengunjung. Kode animasi menggunakan GSAP lokal.

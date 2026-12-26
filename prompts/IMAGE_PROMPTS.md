@@ -1824,3 +1824,304 @@ public/assets/collection/mini-5.png • panel of original generated artwork
 Thalassor • isolated panel from the six miniatures
 
 Referensi — collection-minis
+
+## merch-print
+public/assets/collection/catalog/print.png • original generated concept
+
+Produce a polished product mockup contact sheet for The Hollowverse. Attached image 1 is the fractured eclipse festival emblem; reproduce this precise six-spiked symbol wherever appropriate. Image 2 is the official cute toy lineup; retain their exact looks whenever depicted. A single 3:2 landscape image, EXACTLY THREE COLUMNS AND TWO ROWS of equally sized square product photos. NO borders, no separators. Each product fully contained with breathing space in its own square. Place centers at x=16.67%,50%,83.33%, y=25%,75% respectively. Uniform seamless warm light stone grey backdrop and soft studio contact shadows. Premium obsidian, aged silver, copper and champagne foil, cinematic fantasy merchandise. Detailed catalog photography at high resolution. Each cell shows ONLY its assigned product. TOP LEFT shows six-stamp traveller passport, black leather with gilt eclipse and a peek at the six blank circular stamp outlines inside. TOP MIDDLE shows one cream sticker sheet of die cut celestial portal icons in jewel tones with gold outlines. TOP RIGHT shows one long horizontal black admission ticket with perforation stub and metallic copper foil eclipse. BOTTOM LEFT shows one beautiful vertical Guardian trading card with a detailed engraved illustration of the gold black pharaoh Khepra on an ornate foil black border. BOTTOM MIDDLE shows fanned stack of color photographic fantasy landscape postcards of different mysterious portal worlds. BOTTOM RIGHT shows single unframed vertical campaign poster on paper showing a burning red solar eclipse above a black volcanic ravine with central dark atmospheric sky. No captions, no lettering, no watermark, no other objects.
+
+Referensi — symbol, collection-minis
+
+## merch-passport
+public/assets/collection/catalog/passport.png • panel of original generated artwork
+
+Paspor enam cap • panel 1 of Paper & print
+
+Referensi — merch-print
+
+## merch-stickers
+public/assets/collection/catalog/stickers.png • panel of original generated artwork
+
+Lembar stiker • panel 2 of Paper & print
+
+Referensi — merch-print
+
+## merch-ticket
+public/assets/collection/catalog/ticket.png • panel of original generated artwork
+
+Tiket foil • panel 3 of Paper & print
+
+Referensi — merch-print
+
+## merch-guardian-card
+public/assets/collection/catalog/guardian-card.png • panel of original generated artwork
+
+Kartu Guardian • panel 4 of Paper & print
+
+Referensi — merch-print
+
+## merch-postcards
+public/assets/collection/catalog/postcards.png • panel of original generated artwork
+
+Set kartu pos • panel 5 of Paper & print
+
+Referensi — merch-print
+
+## merch-poster
+public/assets/collection/catalog/poster.png • panel of original generated artwork
+
+Poster edisi bab • panel 6 of Paper & print
+
+Referensi — merch-print
+
+## merch-daily
+public/assets/collection/catalog/daily.png • original generated concept
+
+Produce a polished product mockup contact sheet for The Hollowverse. Attached image 1 is the fractured eclipse festival emblem; reproduce this precise six-spiked symbol wherever appropriate.  A single 3:2 landscape image, EXACTLY THREE COLUMNS AND TWO ROWS of equally sized square product photos. NO borders, no separators. Each product fully contained with breathing space in its own square. Place centers at x=16.67%,50%,83.33%, y=25%,75% respectively. Uniform seamless warm light stone grey backdrop and soft studio contact shadows. Premium obsidian, aged silver, copper and champagne foil, cinematic fantasy merchandise. Detailed catalog photography at high resolution. Each cell shows ONLY its assigned product. TOP LEFT shows one loop of black woven festival wristband with gold woven celestial pattern and bronze clasp. TOP MIDDLE shows one intricate black enamel eclipse lapel pin with silver rays mounted on a small charcoal backing card. TOP RIGHT shows one big metal split-ring keychain with a brushed gold eclipse pendant. BOTTOM LEFT shows a long black printed neck lanyard arranged in a loop with a metal clip and no badge. BOTTOM MIDDLE shows a thick sculpted rectangular 3D souvenir fridge magnet of a turquoise stone portal with raised ocean waves, angled so the black magnet backing is visible. BOTTOM RIGHT shows an elegant fully opened black pleated handheld folding fan, gold celestial linework and wood ribs. No captions, no lettering, no watermark, no other objects.
+
+Referensi — symbol
+
+## merch-wristband
+public/assets/collection/catalog/wristband.png • panel of original generated artwork
+
+Gelang tenun • panel 1 of Daily objects
+
+Referensi — merch-daily
+
+## merch-pin
+public/assets/collection/catalog/pin.png • panel of original generated artwork
+
+Pin enamel • panel 2 of Daily objects
+
+Referensi — merch-daily
+
+## merch-keyring
+public/assets/collection/catalog/keyring.png • panel of original generated artwork
+
+Gantungan kunci • panel 3 of Daily objects
+
+Referensi — merch-daily
+
+## merch-lanyard
+public/assets/collection/catalog/lanyard.png • panel of original generated artwork
+
+Lanyard • panel 4 of Daily objects
+
+Referensi — merch-daily
+
+## merch-magnet
+public/assets/collection/catalog/magnet.png • panel of original generated artwork
+
+Magnet portal • panel 5 of Daily objects
+
+Referensi — merch-daily
+
+## merch-fan
+public/assets/collection/catalog/fan.png • panel of original generated artwork
+
+Kipas lipat • panel 6 of Daily objects
+
+Referensi — merch-daily
+
+## merch-wear
+public/assets/collection/catalog/wear.png • original generated concept
+
+Produce a polished product mockup contact sheet for The Hollowverse. Attached image 1 is the fractured eclipse festival emblem; reproduce this precise six-spiked symbol wherever appropriate.  A single 3:2 landscape image, EXACTLY THREE COLUMNS AND TWO ROWS of equally sized square product photos. NO borders, no separators. Each product fully contained with breathing space in its own square. Place centers at x=16.67%,50%,83.33%, y=25%,75% respectively. Uniform seamless warm light stone grey backdrop and soft studio contact shadows. Premium obsidian, aged silver, copper and champagne foil, cinematic fantasy merchandise. Detailed catalog photography at high resolution. Each cell shows ONLY its assigned product. TOP LEFT shows heavyweight oversized short sleeve black t-shirt laid flat with small gold eclipse on left chest. TOP MIDDLE shows black hooded sweatshirt contrasting ornate silver celestial embroidery, clearly visible hood and long sleeves. TOP RIGHT shows black baseball cap in three quarter view embroidered eclipse. BOTTOM LEFT shows square black bandana laid out in full with detailed copper eclipse border. BOTTOM MIDDLE shows black canvas tote with two handles and rich copper eclipse artwork. BOTTOM RIGHT shows one standalone embroidered iron-on badge patch in the shape of an eclipse, visibly textured metallic thread edges. No captions, no lettering, no watermark, no other objects.
+
+Referensi — symbol
+
+## merch-tee
+public/assets/collection/catalog/tee.png • panel of original generated artwork
+
+Kaus heavyweight • panel 1 of Wearables
+
+Referensi — merch-wear
+
+## merch-hoodie
+public/assets/collection/catalog/hoodie.png • panel of original generated artwork
+
+Hoodie bordir • panel 2 of Wearables
+
+Referensi — merch-wear
+
+## merch-cap
+public/assets/collection/catalog/cap.png • panel of original generated artwork
+
+Topi • panel 3 of Wearables
+
+Referensi — merch-wear
+
+## merch-bandana
+public/assets/collection/catalog/bandana.png • panel of original generated artwork
+
+Bandana • panel 4 of Wearables
+
+Referensi — merch-wear
+
+## merch-tote
+public/assets/collection/catalog/tote.png • panel of original generated artwork
+
+Tote kanvas • panel 5 of Wearables
+
+Referensi — merch-wear
+
+## merch-patch
+public/assets/collection/catalog/patch.png • panel of original generated artwork
+
+Patch bordir • panel 6 of Wearables
+
+Referensi — merch-wear
+
+## merch-home
+public/assets/collection/catalog/home.png • original generated concept
+
+Produce a polished product mockup contact sheet for The Hollowverse. Attached image 1 is the fractured eclipse festival emblem; reproduce this precise six-spiked symbol wherever appropriate.  A single 3:2 landscape image, EXACTLY THREE COLUMNS AND TWO ROWS of equally sized square product photos. NO borders, no separators. Each product fully contained with breathing space in its own square. Place centers at x=16.67%,50%,83.33%, y=25%,75% respectively. Uniform seamless warm light stone grey backdrop and soft studio contact shadows. Premium obsidian, aged silver, copper and champagne foil, cinematic fantasy merchandise. Detailed catalog photography at high resolution. Each cell shows ONLY its assigned product. TOP LEFT shows black brushed steel travel tumbler with lid gold eclipse engraving. TOP MIDDLE shows transparent thick bottom lowball drinking glass engraved with an eclipse. TOP RIGHT shows single black circular obsidian drink coaster with gold inlay seen slightly from above. BOTTOM LEFT shows matte black ceramic coffee mug with broad handle and gold eclipse. BOTTOM MIDDLE shows shallow oval antique metal valet tray with raised edge and silver eclipse center seen slightly overhead. BOTTOM RIGHT shows sculptural solar eclipse tabletop lamp black disc with warm glowing backlit halo on short metallic stand. No captions, no lettering, no watermark, no other objects.
+
+Referensi — symbol
+
+## merch-tumbler
+public/assets/collection/catalog/tumbler.png • panel of original generated artwork
+
+Tumbler baja • panel 1 of Table & home
+
+Referensi — merch-home
+
+## merch-glass
+public/assets/collection/catalog/glass.png • panel of original generated artwork
+
+Gelas ukir • panel 2 of Table & home
+
+Referensi — merch-home
+
+## merch-coaster
+public/assets/collection/catalog/coaster.png • panel of original generated artwork
+
+Coaster • panel 3 of Table & home
+
+Referensi — merch-home
+
+## merch-mug
+public/assets/collection/catalog/mug.png • panel of original generated artwork
+
+Mug keramik • panel 4 of Table & home
+
+Referensi — merch-home
+
+## merch-tray
+public/assets/collection/catalog/tray.png • panel of original generated artwork
+
+Tray logam • panel 5 of Table & home
+
+Referensi — merch-home
+
+## merch-lamp
+public/assets/collection/catalog/lamp.png • panel of original generated artwork
+
+Lampu meja gerhana • panel 6 of Table & home
+
+Referensi — merch-home
+
+## merch-collector
+public/assets/collection/catalog/collector.png • original generated concept
+
+Produce a polished product mockup contact sheet for The Hollowverse. Attached image 1 is the fractured eclipse festival emblem; reproduce this precise six-spiked symbol wherever appropriate. Image 2 is the official cute toy lineup; retain their exact looks whenever depicted. A single 3:2 landscape image, EXACTLY THREE COLUMNS AND TWO ROWS of equally sized square product photos. NO borders, no separators. Each product fully contained with breathing space in its own square. Place centers at x=16.67%,50%,83.33%, y=25%,75% respectively. Uniform seamless warm light stone grey backdrop and soft studio contact shadows. Premium obsidian, aged silver, copper and champagne foil, cinematic fantasy merchandise. Detailed catalog photography at high resolution. Each cell shows ONLY its assigned product. TOP LEFT shows a complete family group of all SIX reference vinyl toys standing close together in two tiers inside this first cell only. TOP MIDDLE shows one collectible silver minted eclipse coin with reeded edge. TOP RIGHT shows an empty clear acrylic rectangular figurine showcase with an ornate black plinth. BOTTOM LEFT shows thick premium hardcover coffee table art book slightly open on a color spread of a gothic portal painting. BOTTOM MIDDLE shows one miniature porcelain sculpted teal ruin portal diorama with tiny rocks on a black oval base. BOTTOM RIGHT shows one soft plush keychain bag charm of the reference black and gold pharaoh chibi with gold clasp. No captions, no lettering, no watermark, no other objects.
+
+Referensi — symbol, collection-minis
+
+## merch-vinyl-set
+public/assets/collection/catalog/vinyl-set.png • panel of original generated artwork
+
+Enam figur vinil • panel 1 of Collector series
+
+Referensi — merch-collector
+
+## merch-token
+public/assets/collection/catalog/token.png • panel of original generated artwork
+
+Token logam • panel 2 of Collector series
+
+Referensi — merch-collector
+
+## merch-display-case
+public/assets/collection/catalog/display-case.png • panel of original generated artwork
+
+Kotak pajang • panel 3 of Collector series
+
+Referensi — merch-collector
+
+## merch-art-book
+public/assets/collection/catalog/art-book.png • panel of original generated artwork
+
+Buku seni • panel 4 of Collector series
+
+Referensi — merch-collector
+
+## merch-diorama
+public/assets/collection/catalog/diorama.png • panel of original generated artwork
+
+Diorama portal • panel 5 of Collector series
+
+Referensi — merch-collector
+
+## merch-charm
+public/assets/collection/catalog/charm.png • panel of original generated artwork
+
+Bag charm plush • panel 6 of Collector series
+
+Referensi — merch-collector
+
+## merch-kids
+public/assets/collection/catalog/kids.png • original generated concept
+
+Produce a polished product mockup contact sheet for The Hollowverse. Attached image 1 is the fractured eclipse festival emblem; reproduce this precise six-spiked symbol wherever appropriate. Image 2 is the official cute toy lineup; retain their exact looks whenever depicted. A single 3:2 landscape image, EXACTLY THREE COLUMNS AND TWO ROWS of equally sized square product photos. NO borders, no separators. Each product fully contained with breathing space in its own square. Place centers at x=16.67%,50%,83.33%, y=25%,75% respectively. Uniform seamless light vanilla cream backdrop and soft studio contact shadows. Whimsical collectible family edition with candy pastel accents and gentle faces. Detailed catalog photography at high resolution. Each cell shows ONLY its assigned product. TOP LEFT shows open coloring book showing simple black outline drawings of little dinosaur and pharaoh friends and crayons. TOP MIDDLE shows a flat die cut paper eye mask in the shape of the violet butterfly wings of Nyxara with cutout eye holes. TOP RIGHT shows small pastel sticker passport booklet with gold eclipse and six round colorful collectible stickers on its open page. BOTTOM LEFT shows a mint drawstring fabric backpack printed with the cute charcoal dinosaur character. BOTTOM MIDDLE shows stack of kids illustrated story cards with rounded corners, top card features the jolly red ringmaster and moonlit carnival. BOTTOM RIGHT shows single soft stitched stuffed cloth doll of the adorable blue ice king with rounded felt crown and embroidered eyes. No captions, no lettering, no watermark, no other objects.
+
+Referensi — symbol, collection-minis
+
+## merch-coloring-book
+public/assets/collection/catalog/coloring-book.png • panel of original generated artwork
+
+Buku mewarnai • panel 1 of Kids edition
+
+Referensi — merch-kids
+
+## merch-mask
+public/assets/collection/catalog/mask.png • panel of original generated artwork
+
+Topeng kertas • panel 2 of Kids edition
+
+Referensi — merch-kids
+
+## merch-sticker-passport
+public/assets/collection/catalog/sticker-passport.png • panel of original generated artwork
+
+Paspor stiker • panel 3 of Kids edition
+
+Referensi — merch-kids
+
+## merch-backpack
+public/assets/collection/catalog/backpack.png • panel of original generated artwork
+
+Tas serut • panel 4 of Kids edition
+
+Referensi — merch-kids
+
+## merch-story-cards
+public/assets/collection/catalog/story-cards.png • panel of original generated artwork
+
+Kartu cerita • panel 5 of Kids edition
+
+Referensi — merch-kids
+
+## merch-plush
+public/assets/collection/catalog/plush.png • panel of original generated artwork
+
+Boneka kain • panel 6 of Kids edition
+
+Referensi — merch-kids
+
+## merch-blind-box
+public/assets/collection/catalog/blind-box.png • original generated concept
+
+A single luxury designer toy campaign still life, wide landscape 16:9, realistic studio photograph. Design adorable, expensive Japanese art toy BLIND BOX packaging for "MINI GUARDIANS" by "THE HOLLOWVERSE". First reference shows the exact six vinyl figures, second reference is the brand eclipse symbol. Hero in center-left is ONE prominent opaque premium warm ivory cuboid paperboard mystery toy box standing upright facing slightly right, crisp visible top, front and right faces, no window. Intricate die stamped metallic gold eclipse arch, playful die printed soft lavender clouds and stars along the bottom, central gorgeous printed chibi illustration of the cute purple butterfly girl from the reference with big glossy sparkling eyes, tiny embossed moons and little gilded corner ornaments. Precise front typography "THE HOLLOWVERSE" small at top, "MINI GUARDIANS" larger with elegant playful serif, "SERIES 01" small. Side panel shows tiny colorful illustrated lineup icons. Next to the box at right, a real adorable little 3D vinyl glossy eyed black gold pharaoh figure from reference about 2/3 box height, with tiny feet and sweet warm face; in foreground an ivory gold collectible character card featuring the same pharaoh, a crinkled opened champagne gold foil mystery pouch lies beside it. All items fully in frame. Soft lavender seamless sweep background, luxurious specular foil highlights plus soft studio shadows. Elegant balanced composition with tactile paper, vinyl, and foil, studio art direction. No other writing, no unrelated brands, no watermarks.
+
+Referensi — collection-minis, symbol
