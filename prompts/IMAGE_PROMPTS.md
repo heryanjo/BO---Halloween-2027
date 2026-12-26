@@ -1768,3 +1768,59 @@ public/assets/realms/abyss/objects/14.png • panel of original generated artwor
 Detail Bioluminescent coral table ornaments from breakdown panel 14
 
 Referensi — abyss-breakdown
+
+## collection-minis
+public/assets/collection/minis.png • original generated concept
+
+Turn the six specific Hollowverse guardians in the attached official lineup into SIX utterly adorable original collectible premium designer vinyl blind box toys for a family exhibition. One landscape 3:2 studio product catalog photograph, EXACTLY 3 equal columns by 2 equal rows of individual figures on one seamless warm vanilla cream studio backdrop, front on, orthographic, no horizon. Centers at 16.7%,50%,83.3% and 25%,75%. Equal generous margins around EVERY figure, no touching, no lines. Upper row Khepra obsidian gold little masked pharaoh with gold crescent headdress, Ringmaster ivory face with whimsical red hat cane and crimson coat, Varkon baby charcoal dinosaur glowing orange fissures, lower row Cryon pale blue translucent ice king crown, Nyxara violet emerald moth girl cute antenna and folded wings, Thalassor little teal ocean prince with coral crown and tiny curled tentacles. Big round plump heads, two sparkling oval eyes, tiny rounded feet, mischievous soft cheeky faces, consistent toy proportions, signature tiny gold eclipse chest clasps. Tactile matte designer vinyl, subtle glossy trim and highlights, delightful details, diffused soft shadows. No props outside silhouette, no type, no packaging, no captions, no logos, no existing toy characters.
+
+Referensi — lineup
+
+## collection-capsule
+public/assets/collection/capsule.png • original generated concept
+
+Wide landscape luxury editorial product photograph for an original nocturnal eclipse-themed music festival capsule collection. Meticulously styled flat lay on deep charcoal stone with warm rim lighting. Three equal groups with air between them. Left group folded heavyweight black hoodie, small silver broken solar eclipse print on black cap, dark canvas tote. Middle group steel travel flask with tiny etched eclipse, black bandana with ornate copper sun pattern, silver enamel celestial pins on black cards and black wristband. Right group fan of six illustrated dark fantasy portal postcards, burnished medallion, embossed black passport notebook with silver solar eclipse and embossed ticket stubs. Photoreal tactile premium craftsmanship, near-black, copper, antique silver. No text, letters, company logos or watermarks.
+
+Referensi — tanpa referensi
+
+## collection-mini-0
+public/assets/collection/mini-0.png • panel of original generated artwork
+
+Khepra • isolated panel from the six miniatures
+
+Referensi — collection-minis
+
+## collection-mini-1
+public/assets/collection/mini-1.png • panel of original generated artwork
+
+Ringmaster • isolated panel from the six miniatures
+
+Referensi — collection-minis
+
+## collection-mini-2
+public/assets/collection/mini-2.png • panel of original generated artwork
+
+Varkon • isolated panel from the six miniatures
+
+Referensi — collection-minis
+
+## collection-mini-3
+public/assets/collection/mini-3.png • panel of original generated artwork
+
+Cryon • isolated panel from the six miniatures
+
+Referensi — collection-minis
+
+## collection-mini-4
+public/assets/collection/mini-4.png • panel of original generated artwork
+
+Nyxara • isolated panel from the six miniatures
+
+Referensi — collection-minis
+
+## collection-mini-5
+public/assets/collection/mini-5.png • panel of original generated artwork
+
+Thalassor • isolated panel from the six miniatures
+
+Referensi — collection-minis

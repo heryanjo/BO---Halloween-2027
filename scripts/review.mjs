@@ -10,6 +10,7 @@ await run(async(p,url)=>{
  await p.evaluate(()=>document.fonts.ready)
  await shot('desktop')
  const click=s=>p.locator(s).first().click()
+ await click('[data-act=menu]')
  await click('.present')
  await p.waitForSelector('.deck')
  console.log('Fullscreen',await p.evaluate(()=>!!document.fullscreenElement))

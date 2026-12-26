@@ -1,4 +1,13 @@
 # The Hollowverse
+
+## Revisi program Oktober
+
+Konsep Hollowverse disetujui pemilik. KV, logo, enam dunia dan referensi Guardian asli dipertahankan. Dunia masih bisa diganti. Desain Mini Guardians dan produk turunan merupakan usulan baru.
+
+- 79 slide termasuk 5 halaman identitas yang juga diekspor sebagai PDF terpisah. Buka presentasi dari bagian bawah Menu.
+- Dua gambar sumber baru dan enam panel turunan. Prompt ada di prompts/collection.json.
+- Halaman #nights, #kids, #collectibles dan #merch. Kampanye lima tahap memakai jadwal usulan. Reservasi, hadiah dan pemilihan finalis memerlukan keputusan tim acara.
+- Uji Chrome untuk tampilan ponsel, tablet, desktop, navigasi, kartu dan paspor. Visualisasi produk belum menjadi spesifikasi pabrik.
 ## Versi tinjauan kreatif • 17 Desember 2026
 
 Publikasi GitHub disiapkan untuk repository heryanjo/BO---Halloween-2027. Pemilik menyetujui perubahan dari private menjadi public untuk GitHub Pages. Workflow membangun situs dari main dan memakai awalan jalur /BO---Halloween-2027/.
@@ -13,4 +22,4 @@ Publikasi GitHub disiapkan untuk repository heryanjo/BO---Halloween-2027. Pemili
 
 ## Keputusan yang masih terbuka
 
-Mintakan aset resmi Black Owl dan persetujuan arah logo serta Guardian sebelum produksi. Sesuaikan ornamen yang berbeda antarsudut terhadap berkas induk untuk 3D. Tetapkan outlet setelah survei. Konfirmasi akses, jalur evakuasi, penempatan objek, keamanan dan garis pandang bersama tim venue. Tidak ada ukuran, biaya, atau keputusan teknis final.
+Mintakan aset resmi Black Owl dan konfirmasi desain Guardian sebelum produksi. Sesuaikan ornamen yang berbeda antarsudut terhadap berkas induk untuk 3D. Tetapkan outlet setelah survei. Konfirmasi akses, jalur evakuasi, penempatan objek, keamanan dan garis pandang bersama tim venue. Tidak ada ukuran, biaya, atau keputusan teknis final.

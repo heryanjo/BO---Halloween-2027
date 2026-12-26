@@ -4514,5 +4514,151 @@
     "status": "extracted",
     "approval": "pending",
     "web": "/assets/realms/abyss/objects/14.webp"
+  },
+  {
+    "id": "collection-minis",
+    "realm": "master",
+    "category": "collection",
+    "prompt": "Turn the six specific Hollowverse guardians in the attached official lineup into SIX utterly adorable original collectible premium designer vinyl blind box toys for a family exhibition. One landscape 3:2 studio product catalog photograph, EXACTLY 3 equal columns by 2 equal rows of individual figures on one seamless warm vanilla cream studio backdrop, front on, orthographic, no horizon. Centers at 16.7%,50%,83.3% and 25%,75%. Equal generous margins around EVERY figure, no touching, no lines. Upper row Khepra obsidian gold little masked pharaoh with gold crescent headdress, Ringmaster ivory face with whimsical red hat cane and crimson coat, Varkon baby charcoal dinosaur glowing orange fissures, lower row Cryon pale blue translucent ice king crown, Nyxara violet emerald moth girl cute antenna and folded wings, Thalassor little teal ocean prince with coral crown and tiny curled tentacles. Big round plump heads, two sparkling oval eyes, tiny rounded feet, mischievous soft cheeky faces, consistent toy proportions, signature tiny gold eclipse chest clasps. Tactile matte designer vinyl, subtle glossy trim and highlights, delightful details, diffused soft shadows. No props outside silhouette, no type, no packaging, no captions, no logos, no existing toy characters.",
+    "dependencies": [
+      "lineup"
+    ],
+    "file": "public/assets/collection/minis.png",
+    "web": "/assets/collection/minis.webp",
+    "status": "generated",
+    "approval": "pending",
+    "source": "original generated concept"
+  },
+  {
+    "id": "collection-capsule",
+    "realm": "master",
+    "category": "collection",
+    "prompt": "Wide landscape luxury editorial product photograph for an original nocturnal eclipse-themed music festival capsule collection. Meticulously styled flat lay on deep charcoal stone with warm rim lighting. Three equal groups with air between them. Left group folded heavyweight black hoodie, small silver broken solar eclipse print on black cap, dark canvas tote. Middle group steel travel flask with tiny etched eclipse, black bandana with ornate copper sun pattern, silver enamel celestial pins on black cards and black wristband. Right group fan of six illustrated dark fantasy portal postcards, burnished medallion, embossed black passport notebook with silver solar eclipse and embossed ticket stubs. Photoreal tactile premium craftsmanship, near-black, copper, antique silver. No text, letters, company logos or watermarks.",
+    "dependencies": [],
+    "file": "public/assets/collection/capsule.png",
+    "web": "/assets/collection/capsule.webp",
+    "status": "generated",
+    "approval": "pending",
+    "source": "original generated concept"
+  },
+  {
+    "id": "collection-mini-0",
+    "realm": "master",
+    "category": "collection",
+    "prompt": "Khepra • isolated panel from the six miniatures",
+    "dependencies": [
+      "collection-minis"
+    ],
+    "file": "public/assets/collection/mini-0.png",
+    "web": "/assets/collection/mini-0.webp",
+    "status": "extracted",
+    "approval": "pending",
+    "source": "panel of original generated artwork",
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 505,
+      "height": 494
+    }
+  },
+  {
+    "id": "collection-mini-1",
+    "realm": "master",
+    "category": "collection",
+    "prompt": "Ringmaster • isolated panel from the six miniatures",
+    "dependencies": [
+      "collection-minis"
+    ],
+    "file": "public/assets/collection/mini-1.png",
+    "web": "/assets/collection/mini-1.webp",
+    "status": "extracted",
+    "approval": "pending",
+    "source": "panel of original generated artwork",
+    "crop": {
+      "left": 505,
+      "top": 0,
+      "width": 509,
+      "height": 494
+    }
+  },
+  {
+    "id": "collection-mini-2",
+    "realm": "master",
+    "category": "collection",
+    "prompt": "Varkon • isolated panel from the six miniatures",
+    "dependencies": [
+      "collection-minis"
+    ],
+    "file": "public/assets/collection/mini-2.png",
+    "web": "/assets/collection/mini-2.webp",
+    "status": "extracted",
+    "approval": "pending",
+    "source": "panel of original generated artwork",
+    "crop": {
+      "left": 1014,
+      "top": 0,
+      "width": 522,
+      "height": 494
+    }
+  },
+  {
+    "id": "collection-mini-3",
+    "realm": "master",
+    "category": "collection",
+    "prompt": "Cryon • isolated panel from the six miniatures",
+    "dependencies": [
+      "collection-minis"
+    ],
+    "file": "public/assets/collection/mini-3.png",
+    "web": "/assets/collection/mini-3.webp",
+    "status": "extracted",
+    "approval": "pending",
+    "source": "panel of original generated artwork",
+    "crop": {
+      "left": 0,
+      "top": 494,
+      "width": 505,
+      "height": 530
+    }
+  },
+  {
+    "id": "collection-mini-4",
+    "realm": "master",
+    "category": "collection",
+    "prompt": "Nyxara • isolated panel from the six miniatures",
+    "dependencies": [
+      "collection-minis"
+    ],
+    "file": "public/assets/collection/mini-4.png",
+    "web": "/assets/collection/mini-4.webp",
+    "status": "extracted",
+    "approval": "pending",
+    "source": "panel of original generated artwork",
+    "crop": {
+      "left": 505,
+      "top": 494,
+      "width": 509,
+      "height": 530
+    }
+  },
+  {
+    "id": "collection-mini-5",
+    "realm": "master",
+    "category": "collection",
+    "prompt": "Thalassor • isolated panel from the six miniatures",
+    "dependencies": [
+      "collection-minis"
+    ],
+    "file": "public/assets/collection/mini-5.png",
+    "web": "/assets/collection/mini-5.webp",
+    "status": "extracted",
+    "approval": "pending",
+    "source": "panel of original generated artwork",
+    "crop": {
+      "left": 1014,
+      "top": 494,
+      "width": 522,
+      "height": 530
+    }
   }
 ]

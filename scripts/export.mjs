@@ -17,6 +17,7 @@ await run(async(p,url)=>{
  return [...el.querySelectorAll('img,h2,p,h3,small,figcaption')].filter(e=>{const r=e.getBoundingClientRect();return r.right>b.right+1||r.bottom>b.bottom+1||r.left<b.left-1}).map(e=>[i+1,e.textContent||e.src])
  }))
  if(bad.length)throw Error(JSON.stringify(bad))
+ await p.pdf({path:'exports/HOLLOWVERSE_BRAND_GUIDELINES.pdf',pageRanges:'4-8',printBackground:true,preferCSSPageSize:true})
  await p.pdf({path:'exports/BLACK_OWL_HALLOWEEN_2027_THE_HOLLOWVERSE.pdf',printBackground:true,preferCSSPageSize:true,tagged:true})
  console.log(slides.length+' slides')
 })

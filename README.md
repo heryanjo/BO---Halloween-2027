@@ -20,7 +20,9 @@ npm run dev
 Buka alamat Local dari Vite, biasanya http://localhost:5173. Bila PowerShell membatasi npm.ps1, gunakan npm.cmd untuk kedua perintah. Instalasi pertama memerlukan akses npm. Situs mengambil font, ilustrasi, dan materi kampanye dari komputer lokal. Ctrl+C menghentikan server.
 
 ### Untuk presenter
-Tekan Presentation di kanan atas. Panah kiri dan kanan berpindah slide. O menampilkan atau menutup ikhtisar, F mengubah layar penuh. Home dan End menuju awal atau akhir. Tombol × menutup presentasi. Esc dapat keluar dari layar penuh lebih dahulu. Pilih gambar di situs untuk membuka galeri dan gunakan panah untuk berpindah. Suara pembuka bersifat opsional.
+Buka Menu di kanan atas lalu tekan Presentation di paling bawah. Panah kiri dan kanan berpindah slide. O menampilkan atau menutup ikhtisar, F mengubah layar penuh. Home dan End menuju awal atau akhir. Tombol × menutup presentasi. Esc dapat keluar dari layar penuh lebih dahulu. Pilih gambar di situs untuk membuka galeri lalu geser atau gunakan panah. Buka figur koleksi dan ketuk kartunya untuk membaca cerita.
+
+[Panduan logo](exports/HOLLOWVERSE_BRAND_GUIDELINES.pdf) mencakup bentuk utama, simbol, huruf dan warna. [Data Oktober](src/october.js) memuat program, koleksi dan kampanye. Semua jadwal merupakan usulan.
 
 ### Penyuntingan
 - [Data](src/realms.json) menyimpan nama dan kolom outlet. Isi kolom dengan nama outlet hanya setelah keputusan tim. [Narasi](src/story.js) dan [atlas](src/atlas.js) memakai urutan dunia serta objek yang sama. Pertahankan ID untuk menjaga jalur gambar.

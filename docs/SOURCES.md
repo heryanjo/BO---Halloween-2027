@@ -1,4 +1,10 @@
 # Asal materi
+
+Revisi Oktober menambahkan dua gambar sumber dari alat gambar bawaan OpenAI. Enam figur orisinal dibuat dengan acuan susunan potret Guardian, lalu dipisahkan menjadi kartu. Gambar kapsul produk memperlihatkan pilihan material. Total 66 gambar sumber dan 261 entri manifest.
+
+Rujukan program yang diadaptasi untuk Hollowverse meliputi [misteri malam Natural History Museum](https://www.nhm.ac.uk/events/quantum-gate.html), [panggung kostum NightLifeCon](https://www.calacademy.org/nightlife/nightlifecon), [perburuan stiker Disneyland](https://disneyland.disney.go.com/events-tours/plutos-pumpkin-pursuit/) dan [kreasi keluarga LEGOLAND](https://www.legoland.com/california/our-company/blog/brick-or-treat-guide/). [MotionSites Turntable](https://motionsites.ai/design/turntable) menjadi referensi interaksi yang merespons tindakan pengunjung. Kode animasi menggunakan GSAP lokal.
+
+## Materi versi awal
 - [Brief pengguna](brief.txt) menjadi sumber nama, tagline, ruang lingkup kreatif dan daftar dekorasi. Tidak ada gambar venue atau logo resmi yang disertakan.
 - 64 gambar sumber orisinal dibuat dengan alat gambar bawaan OpenAI. Potret utama menjadi referensi setiap variasi karakter. Visual ruang menjadi referensi lembar lingkungan, properti dan LED. Tidak memakai gambar eksternal.
 - 72 tampilan ruang dipisahkan dari 18 papan empat adegan. Sebanyak 81 cuplikan objek berasal dari enam papan dekorasi. Gunakan papan penuh untuk menilai keseluruhan komposisi. Potongan objek berfungsi sebagai gambar katalog.
